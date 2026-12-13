@@ -26,11 +26,10 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
             Blog &amp; Knowledge Hub
           </span>
           <h1 class="mt-5 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
-            Technology Articles, Web Dev Tutorials, Career Tips &amp; SEO Insights
+            Practical Technology Insights. Expert Guidance. Ideas That Move You Forward.
           </h1>
           <p class="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">
-            Practical engineering playbooks, Angular &amp; Spring Boot tutorials, career advice, and
-            local digital strategy written by Villa Tech Solutions engineers and Academy mentors.
+            Explore practical engineering guides, web development tutorials, career advice and digital growth strategies from Villa Tech Solutions engineers and Villa Tech Academy mentors.
           </p>
         </div>
       </div>
@@ -220,8 +219,8 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
 
     <app-cta-banner
       eyebrow="Learn With Our Engineers"
-      title="Want Hands-On Mentorship Beyond Articles?"
-      description="Join our practical Angular, Java Spring Boot, and Full-Stack cohorts at Villa Tech Academy in Nyali or inquire about our software & networking services."
+      title="Ready to Turn Knowledge Into Practical Skills?"
+      description="Join our practical Angular, Java Spring Boot, and Full-Stack cohorts at Villa Tech Academy or inquire about our software & networking services."
       primaryLabel="Explore Villa Tech Academy"
       primaryRoute="/academy"
     />

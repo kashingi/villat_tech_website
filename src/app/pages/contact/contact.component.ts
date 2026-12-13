@@ -109,7 +109,7 @@ import { SITE_CONFIG, buildWhatsAppUrl } from '../../core/config/site.config';
                         id="contact-name"
                         type="text"
                         formControlName="fullName"
-                        placeholder="e.g. Rashid Mwangi"
+                        placeholder="e.g. Rashid Hassan"
                         class="w-full rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-3 text-sm text-slate-900 outline-none transition-all focus:border-sky-500 focus:bg-white focus:ring-2 focus:ring-sky-500/20"
                       />
                       @if (isInvalid('fullName')) {

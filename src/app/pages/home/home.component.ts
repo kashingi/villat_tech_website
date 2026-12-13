@@ -125,8 +125,8 @@ import {
               class="relative overflow-hidden rounded-3xl border border-white/15 bg-navy-900 shadow-2xl shadow-black/50"
             >
               <img
-                src="images/hero-tech.jpg"
-                alt="Villa Tech Solutions modern software engineering and network studio"
+                src="images/hero-tech-welcome.jpg"
+                alt="Welcome to Villa Tech Solutions — Kenyan engineering team collaborating in Nyali, Mombasa"
                 class="aspect-[16/11] w-full object-cover"
               />
               <div
@@ -328,7 +328,7 @@ import {
           <app-section-header
             eyebrow="Our Four Departments"
             title="Integrated Capabilities Across Every Layer of Modern Tech"
-            subtitle="Explore how our four specialized divisions support homes, growing SMEs, corporate teams, and aspiring engineers."
+            subtitle="Discover how we help businesses, organizations, households and aspiring professionals connect, operate, innovate and grow."
           />
           <a
             routerLink="/services"
@@ -518,7 +518,7 @@ import {
             <app-section-header
               eyebrow="Knowledge Department"
               title="Villa Tech Academy"
-              subtitle="Hands-on software engineering cohorts and personal branding services crafted to launch and accelerate technology careers in Kenya and globally."
+              subtitle="Hands-on IT & Digital Literacy, AI Literacy, and software engineering cohorts paired with personal branding services to launch and accelerate careers in Kenya and globally."
               [dark]="true"
             />
 
@@ -573,7 +573,7 @@ import {
             </div>
           </div>
 
-          <!-- 4 Academy Programs Grid -->
+          <!-- Academy Programs Grid -->
           <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:col-span-7">
             @for (course of courses; track course.id) {
               <div
@@ -648,8 +648,8 @@ import {
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <app-section-header
           eyebrow="Client & Student Trust"
-          title="Trusted by Businesses & Graduates Across Mombasa"
-          subtitle="What corporate directors, entrepreneurs, and Villa Tech Academy alumni say about working and learning with us."
+          title="Trusted by Individuals, Businesses and organizations"
+          subtitle="Real experiences. Meaningful partnerships. Technology that delivers value."
           align="center"
         />
 
@@ -706,7 +706,7 @@ import {
     <app-cta-banner
       eyebrow="Start Your Project or Tech Journey"
       title="Ready to Upgrade Your Systems or Upskill Your Career?"
-      description="Visit Villa Tech Solutions Limited in Nyali, Mombasa County, or message our specialists directly for site surveys, software quotes, digital operations, and academy admissions."
+      description="Visit Villa Tech Solutions Limited or message our specialists directly for site surveys, software quotes, digital operations, and academy admissions."
       primaryLabel="Contact Villa Tech"
       primaryRoute="/contact"
       secondaryLabel="WhatsApp Us Now"

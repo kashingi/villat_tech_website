@@ -46,14 +46,14 @@ type CourseLevelFilter = 'All' | 'Beginner' | 'Intermediate' | 'Career Track';
             </span>
 
             <h1 class="mt-5 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
-              Learn Modern Software Engineering &amp; Build a Standout Tech Career
+              Learn. Build. Apply. Grow
             </h1>
 
             <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
-              Practical, mentor-led coding tracks in Nyali, Mombasa and hybrid live labs — covering
-              HTML5, CSS3, JavaScript, TypeScript, Angular, Tailwind CSS, Java, Spring Boot, MySQL,
-              JWT security, Git/GitHub, and CI/CD, paired with executive personal branding &amp; career
-              services.
+              Gain practical technology skills through mentor-led training in Nyali, Mombasa, and flexible hybrid live labs. Explore IT &amp; Digital Literacy, AI Literacy, and Full-Stack Software Engineering, covering MS Office, Google Workspace, AI productivity, HTML5, CSS3, JavaScript, TypeScript, Angular, Java, Spring Boot, MySQL and CI/CD.
+            </p>
+            <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+              Complement your technical skills with professional CV writing, LinkedIn optimization and personal branding services designed to help you stand out.
             </p>
 
             <div class="mt-8 flex flex-wrap items-center gap-3.5">
@@ -61,7 +61,7 @@ type CourseLevelFilter = 'All' | 'Beginner' | 'Intermediate' | 'Career Track';
                 href="#programs"
                 class="inline-flex items-center gap-2 rounded-xl bg-brand-gold px-6 py-3.5 text-sm font-semibold text-navy-950 shadow-lg shadow-brand-gold/25 transition-all hover:bg-brand-gold-light active:scale-[0.98]"
               >
-                <span>Browse Coding Programs</span>
+                <span>Browse Training Programs</span>
                 <mat-icon class="!h-4 !w-4 !text-[18px]">arrow_downward</mat-icon>
               </a>
 
@@ -76,19 +76,19 @@ type CourseLevelFilter = 'All' | 'Beginner' | 'Intermediate' | 'Career Track';
 
             <div class="mt-10 grid grid-cols-2 gap-4 border-t border-white/10 pt-6 sm:grid-cols-4">
               <div>
-                <p class="font-display text-xl font-bold text-white">4 Tracks</p>
-                <p class="text-xs text-slate-400">Intro to Full-Stack</p>
+                <p class="font-display text-xl font-bold text-brand-gold">{{ courses.length }} Programs</p>
+                <p class="text-xs text-slate-400">IT, AI &amp; Software Coding</p>
               </div>
               <div>
-                <p class="font-display text-xl font-bold text-white">100% Practical</p>
+                <p class="font-display text-xl font-bold text-brand-gold">100% Practical</p>
                 <p class="text-xs text-slate-400">Real GitHub Projects</p>
               </div>
               <div>
-                <p class="font-display text-xl font-bold text-white">Nyali &amp; Hybrid</p>
+                <p class="font-display text-xl font-bold text-brand-gold">Nyali &amp; Hybrid</p>
                 <p class="text-xs text-slate-400">Flexible Study Modes</p>
               </div>
               <div>
-                <p class="font-display text-xl font-bold text-white">Career Ready</p>
+                <p class="font-display text-xl font-bold text-brand-gold">Career Ready</p>
                 <p class="text-xs text-slate-400">ATS CV &amp; LinkedIn</p>
               </div>
             </div>
@@ -126,8 +126,8 @@ type CourseLevelFilter = 'All' | 'Beginner' | 'Intermediate' | 'Career Track';
         <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <app-section-header
             eyebrow="Structured Curriculum"
-            title="Software Engineering Training Programs"
-            subtitle="Filter by skill level to find your starting track, inspect detailed learning topics, and submit your enrollment inquiry."
+            title="Academy Training Programs"
+            subtitle="Choose a learning path that matches your experience and career goals. From your first website to building complete software applications, our programmes combine guided instruction with practical development projects."
           />
 
           <!-- Course Level Filter -->
@@ -237,7 +237,7 @@ type CourseLevelFilter = 'All' | 'Beginner' | 'Intermediate' | 'Career Track';
         <app-section-header
           eyebrow="Admissions FAQ"
           title="Frequently Asked Questions"
-          subtitle="Everything prospective students and parents ask before joining Villa Tech Academy."
+          subtitle="Find answers to common questions before starting your learning journey at Villa Tech Academy."
           align="center"
         />
 
@@ -262,7 +262,7 @@ type CourseLevelFilter = 'All' | 'Beginner' | 'Intermediate' | 'Career Track';
 
     <app-cta-banner
       eyebrow="Admissions Open"
-      title="Unsure Which Track Matches Your Goals?"
+      title="Not Sure Which Programme Is Right for You?"
       description="Speak with a Villa Tech Academy advisor in Nyali or on WhatsApp. We will recommend the right roadmap based on your background and career timeline."
       primaryLabel="Talk to an Advisor"
       primaryRoute="/contact"
@@ -291,20 +291,20 @@ export class AcademyComponent {
     {
       question: 'Do I need prior coding experience to enroll?',
       answer:
-        'No prior coding experience is required for Introduction to Web Development or our beginner-friendly entry path into Full-Stack Web Development. For standalone Frontend (Angular) or Backend (Java & Spring Boot) tracks, basic programming familiarity is helpful.',
+        'No. Our Introduction to Web Development programme is designed for beginners with no previous coding experience. For intermediate and career-track programmes, we recommend having the relevant foundational knowledge.',
     },
     {
       question: 'Where are in-person classes held, and is remote/hybrid learning available?',
       answer:
-        'In-person labs take place at our Villa Tech Academy hub in Nyali, Mombasa County. We also offer structured hybrid and live online evening/weekend cohorts for working professionals and university students across Kenya.',
+        'In-person labs take place at our Villa Tech Academy hub in Nyali, Mombasa. We also offer structured hybrid and live online evening/weekend cohorts for working professionals and university students across Africa.',
     },
     {
       question: 'Will I graduate with real projects and a certificate?',
       answer:
-        'Yes. Every student builds real-world portfolio projects hosted on GitHub with live deployments, undergoes mentor code reviews, and receives a Certificate of Completion from Villa Tech Solutions Limited.',
+        'Yes. Every student builds real-world portfolio projects hosted on GitHub with live deployments, undergoes mentor code reviews, and receives a Certificate of Completion from Villa Tech Solutions Academy.',
     },
     {
-      question: 'Can I book Personal Branding & Career Services without joining a coding bootcamp?',
+      question: 'Can I book Personal Branding & Career Services without joining a coding programme?',
       answer:
         'Absolutely! Our ATS-friendly CV writing, cover letter support, LinkedIn optimization, and corporate company profile services are available to all professionals, graduates, and businesses independently.',
     },

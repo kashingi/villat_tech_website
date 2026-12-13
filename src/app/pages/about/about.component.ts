@@ -26,12 +26,16 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
             About Villa Tech Solutions Limited
           </span>
           <h1 class="mt-5 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
-            Engineering Reliable Connectivity, Digital Products &amp; Tech Talent in Mombasa
+            Engineering Connectivity. Building Digital Products &amp; Empowering Tech Talent
           </h1>
           <p class="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">
-            Based in Nyali, Mombasa County, Kenya, we partner with corporate organizations, growing
-            SMEs, institutions, and ambitious learners to turn modern technology into everyday
-            competitive advantage.
+            Based in Nyali, Mombasa County, Kenya, Villa Tech Solutions Limited partners with
+            corporate organizations, growing SMEs, institutions and ambitious learners to turn
+            modern technology into everyday competitive advantage. <br />
+            We bring together networking and infrastructure, digital operations, software
+            engineering and practical technology education to deliver solutions that help businesses
+            operate smarter, individuals access essential digital services and aspiring
+            professionals build successful technology careers.
           </p>
         </div>
       </div>
@@ -44,36 +48,37 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
           <div class="lg:col-span-6">
             <app-section-header
               eyebrow="Company Background"
-              title="Built to Close the Gap Between Everyday Digital Needs & Enterprise Engineering"
+              title="Built to Bridge Everyday Digital Needs and Enterprise Engineering."
             />
             <div class="mt-6 space-y-4 text-base leading-relaxed text-slate-600">
               <p>
                 <strong class="font-semibold text-slate-900">{{ siteConfig.companyName }}</strong>
-                was established in <strong class="font-semibold text-slate-900">Nyali, Mombasa County</strong>
-                with a clear conviction: Kenyan businesses and individuals deserve one dependable
-                technology company capable of handling both physical infrastructure and modern
-                digital innovation at an uncompromising standard.
+                was established in
+                <strong class="font-semibold text-slate-900">Nyali, Mombasa County</strong>
+                with a clear conviction: Businesses and individuals deserve access to reliable,
+                professional and practical technology solutions that address their real-world needs.
               </p>
               <p>
-                Too often, organizations have to coordinate separate vendors for office Wi-Fi, CCTV
-                security, business compliance operations, and custom software — leading to fragmented
-                support and costly downtime. We unified these disciplines into four dedicated
+                Organizations often have to coordinate multiple service providers for office
+                networking, CCTV security, digital operations, business software and technical
+                support. This can create fragmented service delivery, unnecessary complexity and
+                operational challenges. We unified these disciplines into four dedicated
                 departments: <strong class="text-slate-800">Networking</strong>,
                 <strong class="text-slate-800">Operations</strong>,
                 <strong class="text-slate-800">Software Engineering</strong>, and our
                 <strong class="text-slate-800">Knowledge Department (Villa Tech Academy)</strong>.
               </p>
               <p>
-                Today, we serve hospitality properties, logistics enterprises, clinics, estates,
-                SMEs, and aspiring software developers — combining practical coastal accessibility
-                with international engineering craftsmanship.
+                We serve businesses, institutions, professionals, individuals and aspiring developers in Kenya and accross Africa.
               </p>
             </div>
 
             <div class="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
               @for (stat of stats; track stat.label) {
                 <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
-                  <p class="font-display text-2xl font-extrabold text-brand-gold">{{ stat.value }}</p>
+                  <p class="font-display text-2xl font-extrabold text-brand-gold">
+                    {{ stat.value }}
+                  </p>
                   <p class="mt-1 text-xs leading-snug text-slate-600">{{ stat.label }}</p>
                 </div>
               }
@@ -81,7 +86,9 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
           </div>
 
           <div class="space-y-4 lg:col-span-6">
-            <div class="overflow-hidden rounded-3xl border border-slate-200 shadow-lg shadow-slate-900/5">
+            <div
+              class="overflow-hidden rounded-3xl border border-slate-200 shadow-lg shadow-slate-900/5"
+            >
               <img
                 src="images/hero-tech.jpg"
                 alt="Villa Tech Solutions studio"
@@ -130,15 +137,14 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
             </div>
             <h3 class="mt-6 font-display text-2xl font-extrabold text-slate-950">Our Mission</h3>
             <p class="mt-4 text-base leading-relaxed text-slate-600">
-              To deliver reliable, secure, and modern technology services — spanning enterprise
-              networking, digital operations, custom software engineering, and hands-on developer
-              training — that simplify daily work, accelerate business growth, and equip individuals
-              for the digital economy.
+              To deliver reliable, secure and modern technology solutions across networking and infrastructure, digital operations, custom software engineering and practical technology training. We aim to simplify everyday work, improve business efficiency, support sustainable growth and equip individuals with relevant skills for the digital economy.
             </p>
           </div>
 
           <!-- Vision -->
-          <div class="rounded-3xl border border-navy-800 bg-navy-950 p-8 text-white shadow-lg sm:p-10">
+          <div
+            class="rounded-3xl border border-navy-800 bg-navy-950 p-8 text-white shadow-lg sm:p-10"
+          >
             <div
               class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-gold/15 text-brand-gold ring-1 ring-brand-gold/35"
             >
@@ -146,10 +152,7 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
             </div>
             <h3 class="mt-6 font-display text-2xl font-extrabold text-white">Our Vision</h3>
             <p class="mt-4 text-base leading-relaxed text-slate-300">
-              To be the premier technology engineering and digital talent powerhouse on the Kenyan
-              Coast and across East Africa — recognized for uncompromising quality, trusted client
-              relationships, and world-class software professionals trained through Villa Tech
-              Academy.
+              To become a leading technology solutions and digital talent development company in the Kenyan Coast and across East Africa, recognized for engineering excellence, dependable client relationships, innovative solutions and the development of skilled technology professionals through Villa Tech Academy.
             </p>
           </div>
         </div>
@@ -162,7 +165,7 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
         <app-section-header
           eyebrow="What Guides Us"
           title="Our Core Values"
-          subtitle="Six principles reflected in every network cable we terminate, every line of code we ship, and every student we mentor."
+          subtitle="Our values shape how we approach every client engagement, technical project, digital service and learning experience."
           align="center"
         />
 
@@ -192,7 +195,7 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
             <app-section-header
               eyebrow="The Villa Tech Advantage"
               title="Why Choose Villa Tech Solutions?"
-              subtitle="Clients stay with us because we combine engineering depth with approachable, accountable local service."
+              subtitle="We combine technical capabilities, practical service delivery and accessible local support to give clients a dependable technology partner."
             />
 
             <div class="mt-8 flex flex-wrap gap-3">
@@ -214,7 +217,9 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
 
           <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:col-span-7">
             @for (reason of whyChooseUs; track reason.title) {
-              <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs transition-all hover:border-brand-gold/60">
+              <div
+                class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs transition-all hover:border-brand-gold/60"
+              >
                 <div
                   class="flex h-11 w-11 items-center justify-center rounded-xl bg-navy-950 text-brand-gold ring-1 ring-brand-gold/30"
                 >
@@ -235,8 +240,8 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
 
     <app-cta-banner
       eyebrow="Partner With Us"
-      title="Let’s Discuss Your Next Technology Initiative"
-      description="Whether you are upgrading an office network in Nyali, commissioning a custom web application, or enrolling at Villa Tech Academy, we are ready to help."
+      title="Let's Discuss Your Next Technology Initiative"
+      description="Whether you are planning an office network upgrade in Nyali, improving your organization's security, developing a custom web application, seeking dependable digital services or looking to advance your software engineering skills, Villa Tech Solutions Limited is ready to help."
     />
   `,
 })

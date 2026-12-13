@@ -12,44 +12,43 @@ export const PORTFOLIO_CATEGORIES: PortfolioCategory[] = [
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   {
     id: 'bahari-estates-portal',
-    title: 'Bahari Coastal Residences Platform',
+    title: 'Caritas Microfinance Bank',
     category: 'Websites',
-    client: 'Bahari Properties Group',
-    location: 'Nyali, Mombasa',
-    year: '2026',
-    summary:
-      'High-converting luxury coastal real estate website featuring interactive property search, neighborhood guides, and WhatsApp viewing bookings.',
+    client: 'Caritas Properties Group',
+    location: 'Thika, Nairobi',
+    year: '2024',
+    summary: 'A secure and reliable platform designed to support churches in managing their operations, strengthening stewardship, and serving their communities with excellence.',
     description:
       'Designed and developed a fast, SEO-engineered corporate property showcase tailored for Nyali and Diani coastal real estate buyers. Features instant filtering by location and unit type, high-resolution gallery views, and lead capture directly linked to the sales desk.',
-    image: 'images/coastal-web.jpg',
+    image: 'images/caritas-kanisa.png',
     technologies: ['Angular', 'TypeScript', 'Tailwind CSS', 'SEO', 'Google Maps'],
     highlights: [
       'Sub-1.5s page load times on 4G coastal mobile networks',
       '64% increase in qualified viewing inquiries within 90 days',
       'Structured schema markup for top Mombasa real estate search rankings',
     ],
-    liveUrl: 'https://villatechsolutions.co.ke/demos/bahari-residences',
+    liveUrl: 'https://caritas-kanisa.emtechhouse.co.ke',
     featured: true,
   },
   {
     id: 'pwani-erp-suite',
-    title: 'Pwani Logistics & Fleet Management App',
+    title: 'Farmersvoice & Logistics',
     category: 'Web Applications',
-    client: 'Pwani Freight & Clearing Ltd',
-    location: 'Mombasa CBD & Port Reitz',
+    client: 'Farmers & Clearing Ltd',
+    location: 'Mt. Kenya Region',
     year: '2026',
     summary:
-      'Full-stack shipment tracking, automated invoicing, and multi-branch operations dashboard built for coastal clearing and forwarding teams.',
+      'Full-stack shipment tracking, automated invoicing, and logistics management. bringing farmers, stores and wholesale business together',
     description:
       'Replaced fragmented spreadsheets with a unified role-based Angular and Spring Boot web application. Operations managers monitor container milestones, dispatch trucks, generate client statements, and export KRA-ready billing summaries in real time.',
-    image: 'images/software-project.jpg',
+    image: 'images/farmers-voice.png',
     technologies: ['Angular', 'Spring Boot', 'MySQL', 'JWT Auth', 'REST APIs'],
     highlights: [
       'Real-time consignment tracking across 4 branch desks',
       'Automated invoice & dispatch note generation saving 18 hours weekly',
       'Role-based permissions with complete audit trail logging',
     ],
-    liveUrl: 'https://villatechsolutions.co.ke/demos/pwani-logistics',
+    liveUrl: 'https://farmersvoice.kenbrains.com',
     featured: true,
   },
   {

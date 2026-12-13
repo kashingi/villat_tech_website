@@ -10,38 +10,33 @@ export const COMPANY_STATS = [
 export const CORE_VALUES = [
   {
     title: 'Engineering Excellence',
-    description:
-      'Whether wiring a 30-point Wi-Fi network or architecting a Spring Boot and Angular platform, we build with clean standards and long-term maintainability.',
+    description: 'From structured network installations and CCTV configurations to well-designed software applications, we apply sound technical practices, thoughtful implementation and maintainable solutions.',
     icon: 'verified',
   },
   {
     title: 'Reliability & Security',
     description:
-      'Businesses rely on uptime and privacy. We prioritize secure configurations, honest diagnostics, and dependable post-delivery support.',
+      'Businesses rely on uptime and privacy. We prioritize secure configurations, careful implementation, honest technical assessments and dependable support.',
     icon: 'shield',
   },
   {
     title: 'Client-First Partnership',
-    description:
-      'We listen carefully to your operational goals, communicate transparently in plain language, and deliver practical solutions tailored to your budget.',
+    description: 'We listen, understand operational challenges, communicate clearly and provide a practical solutions that align with the client\'s objectives and budget.',
     icon: 'handshake',
   },
   {
     title: 'Practical Innovation',
-    description:
-      'We adopt proven modern technologies — from Tailwind & Angular to Wi-Fi 6 and cloud CI/CD — that produce measurable value rather than buzzwords.',
+    description: 'We embrace proven technologies and modern development approaches that solve real problems. Our focus is not technology for its own sake, but solutions that create measurable value and improve everyday experiences.',
     icon: 'lightbulb',
   },
   {
     title: 'Integrity & Confidentiality',
-    description:
-      'From KRA and e-government operations to enterprise software data, every client record and business system is handled with strict discretion.',
+    description: 'Whether assisting with personal documents, government portal services or business information systems, we approach client information with discretion, responsibility and respect for privacy.',
     icon: 'lock',
   },
   {
     title: 'Community Empowerment',
-    description:
-      'Through Villa Tech Academy, we equip Mombasa and Kenyan youth and professionals with real-world software engineering and career skills.',
+    description: 'We believe technology creates opportunities. Through Villa Tech Academy, we support learners, graduates and professionals in developing practical software engineering capabilities and preparing for opportunities in the digital economy.',
     icon: 'diversity_3',
   },
 ];
@@ -49,8 +44,7 @@ export const CORE_VALUES = [
 export const WHY_CHOOSE_US = [
   {
     title: 'All-in-One Technology Partner',
-    description:
-      'Unite your office networking, CCTV security, daily digital operations, and custom software under one accountable local technology team.',
+    description: 'Bring your networking, CCTV security, daily digital operations, custom software and technology training needs under one accountable technology team.',
     icon: 'hub',
   },
   {
@@ -60,15 +54,23 @@ export const WHY_CHOOSE_US = [
     icon: 'location_on',
   },
   {
-    title: 'Modern Stack & Clean Execution',
-    description:
-      'We work with current enterprise stacks — Angular, TypeScript, Java, Spring Boot, MySQL, Wi-Fi 6, and IP surveillance — avoiding outdated shortcuts.',
+    title: 'Modern Technologies & Clean Execution',
+    description: 'We apply relevant technologies and industry practices across our solutions, including Angular, TypeScript, Java, Spring Boot, MySQL, structured networking, Wi-Fi infrastructure and IP surveillance systems.',
     icon: 'rocket_launch',
   },
   {
-    title: 'Practitioner-Led Academy Training',
-    description:
-      'Students at Villa Tech Academy learn directly from active engineers building real corporate websites, APIs, and business systems.',
+    title: 'Solutions Built Around Your Needs',
+    description: 'We take time to understand your requirements and develop or recommend solutions that address your specific operational, technical and business challenges.',
+    icon: 'workspace_premium',
+  },
+  {
+    title: 'Practical, Practitioner-Led Training',
+    description: 'Through Villa Tech Academy, learners develop practical software engineering skills through structured training, project-based learning and exposure to real-world development workflows.',
+    icon: 'workspace_premium',
+  },
+  {
+    title: 'Support Beyond Delivery',
+    description: 'We provide technical guidance, maintenance and ongoing support services to help clients get continued value from their technology investments.',
     icon: 'workspace_premium',
   },
 ];
@@ -76,9 +78,8 @@ export const WHY_CHOOSE_US = [
 export const TESTIMONIALS: Testimonial[] = [
   {
     id: 't1',
-    quote:
-      'Villa Tech Solutions redesigned our entire hotel Wi-Fi infrastructure in Nyali and installed 24 IP cameras with zero disruption to guests. Connectivity complaints dropped to zero overnight.',
-    author: 'Rashid Mwangi',
+    quote: 'Villa Tech Solutions transformed our hotel Wi-Fi infrastructure in Nyali and installed 24 IP surveillance cameras with minimal disruption to our guests. Connectivity complaints dropped to zero overnight',
+    author: 'Rashid Hassan',
     role: 'Operations Director',
     organization: 'Coral Palm Boutique Hotel, Nyali',
     department: 'Networking & CCTV',
@@ -86,18 +87,16 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     id: 't2',
-    quote:
-      'Their software engineering team built our logistics dashboard in Angular and Spring Boot on schedule. Our clearing clerks now process client invoicing twice as fast with complete accuracy.',
+    quote: 'Villa Tech Solutions developed a distribution and logistics management system tailored to our operations. It has helped streamline workflows, improve coordination and give our team better visibility across business processes.',
     author: 'Grace Wanjiku',
     role: 'Managing Partner',
-    organization: 'Pwani Freight & Clearing Ltd',
+    organization: 'Farmersvoice Distribution & Logistics Ltd',
     department: 'Software Engineering',
     initials: 'GW',
   },
   {
     id: 't3',
-    quote:
-      'Completing the Full-Stack Web Development track at Villa Tech Academy — plus their ATS CV and LinkedIn optimization — helped me land my first junior software developer role within six weeks.',
+    quote: 'Completing the Full-Stack Web Development track at Villa Tech Academy — plus their ATS CV and LinkedIn optimization — helped me land my first junior software developer role within six weeks.',
     author: 'Brian Ochieng',
     role: 'Junior Full-Stack Developer',
     organization: 'Villa Tech Academy Alumnus',
@@ -106,9 +105,8 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     id: 't4',
-    quote:
-      'Whenever we need urgent tender binding, company profile design, or KRA and eCitizen compliance support, the Operations team in Nyali handles everything accurately and on time.',
-    author: 'Amina Hassan',
+    quote: 'Whenever we need urgent tender binding, company profile design, or KRA and eCitizen compliance support, the Operations team handles everything accurately and on time.',
+    author: 'Maimunah Mahmood',
     role: 'Founder',
     organization: 'Coastline Interior Supplies',
     department: 'Operations & Branding',

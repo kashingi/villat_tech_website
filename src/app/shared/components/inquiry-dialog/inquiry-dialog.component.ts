@@ -101,7 +101,7 @@ export interface InquiryDialogData {
                 <input
                   type="text"
                   formControlName="fullName"
-                  placeholder="e.g. Amina Hassan"
+                  placeholder="e.g. Maimunah Mahmood"
                   class="w-full rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-2.5 text-sm text-slate-900 outline-none transition-all focus:border-sky-500 focus:bg-white focus:ring-2 focus:ring-sky-500/20"
                 />
                 @if (isInvalid('fullName')) {

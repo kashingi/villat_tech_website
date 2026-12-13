@@ -2,15 +2,90 @@ import { CareerService, CourseProgram } from '../models/site.models';
 
 export const COURSE_PROGRAMS: CourseProgram[] = [
   {
+    id: 'it-digital-literacy',
+    title: 'IT & Digital Literacy',
+    level: 'Beginner',
+    duration: '6 Weeks',
+    format: 'In-Person (Nyali) & Hybrid Live Labs',
+    summary:
+      'Build everyday workplace fluency across core IT skills, Microsoft Office (Word, Excel, PowerPoint), Google Workspace cloud tools, and safe digital habits.',
+    description:
+      'A practical, confidence-building foundation for students, job seekers, administrators, and entrepreneurs. Move beyond basic computer use to producing polished business documents, automated spreadsheets, executive slide decks, and seamless cloud collaboration across Microsoft Office and Google Workspace.',
+    technologies: [
+      'Computer & OS Essentials',
+      'MS Word',
+      'MS Excel',
+      'MS PowerPoint',
+      'Google Docs & Sheets',
+      'Google Slides & Drive',
+      'Gmail, Calendar & Meet',
+      'Google Forms',
+      'Cloud Collaboration',
+      'Cybersecurity & Ethics',
+    ],
+    topics: [
+      'Computing & OS Essentials: hardware fluency, file organization, typing accuracy & system care',
+      'Microsoft Word Mastery: executive reports, CVs, styles, headers, tables & automated mail merge',
+      'Microsoft Excel Analytics: formulas, functions (IF, XLOOKUP/VLOOKUP), charts & data cleanup',
+      'Microsoft PowerPoint Storytelling: clean visual layouts, transitions & persuasive pitch decks',
+      'Google Workspace Productivity: real-time co-authoring in Docs, Sheets, Slides & Forms surveys',
+      'Cloud & Professional Communication: Gmail etiquette, Drive sharing, Calendar & Google Meet',
+      'Digital Safety & Cyber Hygiene: password hygiene, phishing awareness, backups & online ethics',
+    ],
+    outcomes: [
+      'Create workplace-ready documents, automated spreadsheets, and polished slide presentations',
+      'Collaborate seamlessly across teams with Google Drive, Docs, Sheets, Calendar & Meet',
+      'Operate safely online with practical cybersecurity, backup & professional digital habits',
+    ],
+    icon: 'computer',
+    featured: true,
+  },
+  {
+    id: 'ai-literacy',
+    title: 'AI Literacy',
+    level: 'Beginner',
+    duration: '4 Weeks',
+    format: 'In-Person (Nyali) & Hybrid Live Labs',
+    summary:
+      'Demystify artificial intelligence and master practical prompting, smart research, Office & Workspace AI workflows, and responsible AI use — zero coding required.',
+    description:
+      'Designed for professionals, business owners, educators, and students ready to thrive in the AI era. Learn how modern AI systems actually work, craft high-precision prompts, integrate AI into daily documents and spreadsheets, verify outputs critically, and protect sensitive data.',
+    technologies: [
+      'Generative AI Fundamentals',
+      'Prompt Engineering',
+      'ChatGPT / Gemini / Claude',
+      'AI for Docs & Sheets',
+      'Smart Research & Summaries',
+      'Workflow Automation',
+      'Content & Visual AI',
+      'Fact-Checking & Bias Check',
+      'Data Privacy & AI Ethics',
+    ],
+    topics: [
+      'How Modern AI Works: demystifying LLMs, chatbots, visual models & real-world capabilities',
+      'Precision Prompt Engineering: structured frameworks (Role, Context, Constraints) for accurate output',
+      'AI for Everyday Productivity: drafting proposals, emails, meeting notes & SOPs in minutes',
+      'AI + Spreadsheets & Research: analyzing tables, summarizing PDFs & extracting key insights',
+      'Smart Presentations & Creatives: turning rough notes into structured decks and campaign ideas',
+      'Critical Thinking & Verification: spotting AI hallucinations, checking sources & refining tone',
+      'Responsible AI & Security: safeguarding confidential data, copyright awareness & workplace ethics',
+    ],
+    outcomes: [
+      'Craft structured prompts that turn AI tools into reliable research and writing assistants',
+      'Save hours weekly across documents, spreadsheets, emails, customer replies, and presentations',
+      'Evaluate AI outputs critically and apply strict data-privacy & ethical safeguards',
+    ],
+    icon: 'auto_awesome',
+    featured: true,
+  },
+  {
     id: 'intro-web-dev',
     title: 'Introduction to Web Development',
     level: 'Beginner',
     duration: '6 Weeks',
     format: 'In-Person (Nyali) & Hybrid Live Labs',
-    summary:
-      'Build a rock-solid foundation in modern web standards, responsive interfaces, interactive JavaScript, and Git collaboration.',
-    description:
-      'Designed for aspiring developers, students, and career switchers with zero prior coding experience. You will build and publish responsive multi-page websites from scratch using industry-standard workflows and version control.',
+    summary: 'Start with the foundations of modern web development. Learn to create responsive websites, add interactive features with JavaScript and collaborate using Git and GitHub.',
+    description: 'Designed for aspiring developers, students and career changers with no prior coding experience. By the end of the programme, you will have built and published responsive, multi-page websites from scratch.',
     technologies: [
       'HTML5',
       'CSS3',
@@ -24,10 +99,10 @@ export const COURSE_PROGRAMS: CourseProgram[] = [
     topics: [
       'Semantic HTML5 document architecture & web accessibility fundamentals',
       'Modern CSS3 styling, Flexbox, CSS Grid & mobile-first responsive design',
-      'Rapid responsive prototyping and grid systems with Bootstrap',
-      'Core JavaScript: variables, functions, arrays, objects & ES6+ syntax',
-      'DOM manipulation, browser events & dynamic interactive UI components',
-      'Version control workflows with Git, branching & publishing on GitHub',
+      'Responsive layouts and rapid prototyping using Bootstrap',
+      'JavaScript fundamentals: variables, functions, arrays, objects & ES6+',
+      'DOM manipulation, browser events & interactive user interfaces.',
+      'Git version control, branching and publishing projects on GitHub',
     ],
     outcomes: [
       'Build 3+ responsive, mobile-friendly portfolio websites',
@@ -44,9 +119,9 @@ export const COURSE_PROGRAMS: CourseProgram[] = [
     duration: '10 Weeks',
     format: 'In-Person (Nyali) & Hybrid Live Labs',
     summary:
-      'Master enterprise frontend architecture using TypeScript, Angular, Tailwind CSS, Angular Material, REST API integration, and CI/CD.',
+      'Develop the skills to build maintainable, professional frontend applications using TypeScript, Angular and modern styling frameworks.',
     description:
-      'Step into production-grade frontend engineering. Learn to architect maintainable single-page applications with Angular standalone components, reactive forms, clean styling systems, API data flows, and automated build pipelines.',
+      'Move beyond basic websites into structured application development. Learn Angular standalone architecture, reusable components, reactive forms, API integration and deployment workflows used in modern software projects.',
     technologies: [
       'HTML5',
       'SCSS',
@@ -67,10 +142,10 @@ export const COURSE_PROGRAMS: CourseProgram[] = [
       'Semantic HTML5, modular SCSS architecture & utility styling with Bootstrap/Tailwind CSS',
       'Strongly typed application design with TypeScript interfaces, generics & tooling',
       'Angular standalone components, templates, signals & Angular Material UI systems',
-      'Dependency injection, reusable Angular services & multi-view client routing',
-      'Reactive & template-driven forms with custom validation and UX feedback',
-      'HTTP API integration, asynchronous flows & state management basics',
-      'Team collaboration with Git/GitHub pull requests and automated CI/CD deployments',
+      'Dependency injection, reusable services & client routing',
+      'Reactive, template-driven & signal forms with custom validation and user feedback',
+      'REST API integration, asynchronous data flows & state management basics',
+      'Git/GitHub collaboration, pull requests and automated CI/CD deployments',
     ],
     outcomes: [
       'Architect scalable Angular + TypeScript applications from scratch',
@@ -87,9 +162,9 @@ export const COURSE_PROGRAMS: CourseProgram[] = [
     duration: '12 Weeks',
     format: 'In-Person (Nyali) & Hybrid Live Labs',
     summary:
-      'Engineer secure, high-performance enterprise APIs with Java, OOP, DSA, MySQL, Spring Boot, JWT security, and automated testing.',
+      'Learn to develop reliable backend applications and REST APIs using Java, Spring Boot and MySQL.',
     description:
-      'Focus on the server-side systems that power modern businesses. From solid Java object-oriented programming and data structures to relational database engineering and production Spring Boot REST APIs secured with JWT.',
+      'Understand the systems that power modern business applications. Progress from Java programming and object-oriented design to database development, API engineering, authentication and automated testing.',
     technologies: [
       'Java',
       'OOP',
@@ -108,11 +183,11 @@ export const COURSE_PROGRAMS: CourseProgram[] = [
       'CI/CD',
     ],
     topics: [
-      'Java programming fundamentals, Object-Oriented Programming (OOP) & clean design',
-      'Core Data Structures & Algorithms (DSA) for problem solving and interviews',
-      'Relational DBMS modeling, normalization, SQL querying & MySQL administration',
-      'Building layered REST APIs with Spring Boot, Spring Data JPA & validation',
-      'Spring Security: authentication, role-based authorization & JWT token flows',
+      'Java programming fundamentals, Object-Oriented Programming & clean design',
+      'Data Structures & Algorithms (DSA) for problem solving and technical foundations',
+      'Relational database design, normalization, SQL querying & MySQL administration',
+      'BLayered REST API development using Spring Boot, Spring Data JPA and validation',
+      'Spring Security, authentication, role-based authorization and JWT',
       'API testing (Postman/Swagger) & automated unit testing with JUnit/Mockito',
       'Git/GitHub workflows and backend CI/CD build & release pipelines',
     ],
@@ -131,9 +206,9 @@ export const COURSE_PROGRAMS: CourseProgram[] = [
     duration: '20 Weeks',
     format: 'Intensive Cohort — In-Person (Nyali) & Hybrid',
     summary:
-      'Our flagship end-to-end engineering program combining Angular, TypeScript, Java, Spring Boot, MySQL, JWT security, testing, and cloud deployment.',
+      'Our flagship programme brings frontend and backend engineering together, equipping you to develop complete, database-driven web applications.',
     description:
-      'Become a complete, job-ready software engineer capable of taking a product from database schema and REST API all the way to a responsive Angular interface and live production deployment with full CRUD, auth, testing, and CI/CD.',
+      'Learn to take an application from database design and backend development to a responsive frontend and live deployment. Build complete systems with CRUD operations, REST APIs, authentication, testing and CI/CD.',
     technologies: [
       'Angular',
       'TypeScript',
@@ -144,18 +219,17 @@ export const COURSE_PROGRAMS: CourseProgram[] = [
       'REST APIs',
       'Authentication',
       'JWT',
-      'CRUD',
       'Testing',
       'Git/GitHub',
       'CI/CD',
       'Deployment',
     ],
     topics: [
-      'End-to-end system design connecting Angular & TypeScript frontends with Java Spring Boot APIs',
-      'Database design with MySQL and full-stack CRUD application architecture',
-      'Seamless frontend/backend REST API integration, interceptors & error handling',
-      'Production authentication, role-based access control & JWT security lifecycle',
-      'Comprehensive frontend & backend testing strategies for production confidence',
+      'Full-stack architecture connecting Angular Ts frontends with Java Spring Boot APIs',
+      'MySQL database design and complete CRUD application development',
+      'Frontend and backend integration, REST APIs, interceptors and error handling',
+      'Application authentication, role-based access control and JWT security',
+      'Frontend and backend testing strategies for reliable applications',
       'Collaborative engineering with Git/GitHub, code reviews & branching strategies',
       'CI/CD automation, environment configuration & live cloud deployment',
     ],
@@ -174,26 +248,26 @@ export const CAREER_SERVICES: CareerService[] = [
     id: 'ats-cv-writing',
     title: 'ATS-Friendly CV Writing',
     summary:
-      'Recruiter-tested, keyword-optimized CVs formatted cleanly to pass modern Applicant Tracking Systems and impress hiring managers.',
+      'Professionally structured, keyword-optimized CVs designed to align with Applicant Tracking Systems (ATS) and help recruiters quickly identify your qualifications.',
     highlights: [
       'ATS keyword & structure optimization for tech and corporate roles',
-      'Achievement-focused impact statements & clean modern layout',
-      'Delivered in editable Word and crisp print-ready PDF formats',
+      'Achievement-focused statements that communicate your skills and experience.',
+      'Professionally formatted, editable Word and print-ready PDF versions',
     ],
-    turnaround: '2–3 Business Days',
+    turnaround: '2-3 Business Days',
     icon: 'article',
   },
   {
     id: 'job-applications-cover-letters',
     title: 'Job Application & Cover Letters',
     summary:
-      'Compelling, role-tailored cover letters and structured application support designed to increase interview conversion rates.',
+      'Present a stronger application with tailored cover letters and practical application support aligned with your target roles.',
     highlights: [
-      'Customized cover letters mapped directly to job descriptions',
-      'Application portal guidance and supporting document alignment',
-      'Clear positioning for graduates, mid-level & senior specialists',
+      'Customized cover letters aligned with specific job descriptions',
+      'Guidance on application portals and supporting documents',
+      'Clear professional positioning for graduates and experienced professionals',
     ],
-    turnaround: '1–2 Business Days',
+    turnaround: '1-2 Business Days',
     icon: 'mail',
   },
   {
@@ -202,11 +276,11 @@ export const CAREER_SERVICES: CareerService[] = [
     summary:
       'Transform your LinkedIn profile into a high-visibility professional brand that attracts recruiters, clients, and global opportunities.',
     highlights: [
-      'Search-optimized headline, About narrative & featured portfolio section',
-      'Experience bullet refinement & strategic skills endorsement alignment',
-      'Networking & outreach playbook for East African and remote roles',
+      'Search-optimized headlines, About sections and featured portfolios',
+      'Improved experience descriptions and strategic skills presentation',
+      'Practical networking and outreach guidance for Kenya and remote opportunities',
     ],
-    turnaround: '2–3 Business Days',
+    turnaround: '2-3 Business Days',
     icon: 'person_search',
   },
   {
@@ -215,11 +289,11 @@ export const CAREER_SERVICES: CareerService[] = [
     summary:
       'Executive corporate profiles crafted to win tenders, corporate partnerships, and client trust with sharp messaging and visual polish.',
     highlights: [
-      'Brand story, vision/mission, service matrix & project showcase structure',
-      'Clean print-ready and digital-shareable PDF layout design',
-      'Ideal for SMEs, contractors, agencies & growing enterprises',
+      'Company story, vision, mission, service portfolio and project showcases',
+      'Professional content structure and visual layout',
+      'Print-ready and digitally shareable PDF formats',
     ],
-    turnaround: '3–5 Business Days',
+    turnaround: '3-5 Business Days',
     icon: 'business_center',
   },
 ];
