@@ -67,7 +67,7 @@ export interface InquiryDialogData {
               Thank you, <span class="font-semibold text-slate-900">{{ form.value.fullName }}</span>!
               Your request regarding
               <span class="font-semibold text-sky-700">{{ form.value.topic }}</span>
-              has been logged. Our Nyali team will reach out shortly via phone or email.
+              has been logged. Our Westlands team will reach out shortly via phone or email.
             </p>
 
             <div
@@ -162,9 +162,9 @@ export interface InquiryDialogData {
                   formControlName="studyMode"
                   class="w-full rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-2.5 text-sm text-slate-900 outline-none transition-all focus:border-sky-500 focus:bg-white focus:ring-2 focus:ring-sky-500/20"
                 >
-                  <option value="In-Person (Nyali, Mombasa)">In-Person — Nyali, Mombasa</option>
-                  <option value="Hybrid (In-Person + Online Labs)">Hybrid — In-Person & Live Online</option>
-                  <option value="Evening / Weekend Cohort">Evening / Weekend Cohort</option>
+                  <option value="Live Online (Weekday Cohort)">Live Online — Weekday Cohort</option>
+                  <option value="Live Online (Evening / Weekend Cohort)">Live Online — Evening / Weekend Cohort</option>
+                  <option value="Self-Paced Online + Live Mentor Sessions">Self-Paced Online + Live Mentor Sessions</option>
                 </select>
               </div>
             }
@@ -231,7 +231,7 @@ export class InquiryDialogComponent {
     phone: ['', [Validators.required, Validators.pattern(/^[+\d\s()-]{7,20}$/)]],
     email: ['', [Validators.required, Validators.email]],
     topic: [this.data.preselectedTopic, [Validators.required]],
-    studyMode: ['In-Person (Nyali, Mombasa)'],
+    studyMode: ['Live Online (Weekday Cohort)'],
     notes: ['', [Validators.required, Validators.minLength(10)]],
   });
 

@@ -31,7 +31,7 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
             Proven Delivery Across Software, E-Commerce, Networking &amp; CCTV
           </h1>
           <p class="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">
-            Explore selected projects delivered for coastal hospitality venues, logistics firms,
+            Explore selected projects delivered for hospitality venues, logistics firms,
             clinics, estates, and modern Kenyan businesses. Filter by category or open any case
             study for technical details.
           </p>

@@ -189,7 +189,7 @@ import { SITE_CONFIG, buildWhatsAppUrl } from '../../../core/config/site.config'
             &copy; {{ currentYear }} {{ siteConfig.companyName }}. All rights reserved.
           </p>
           <p>
-            Nyali, Mombasa County, Kenya &middot; Engineered for modern businesses & learners.
+            Westlands, Nairobi, Kenya &middot; Engineered for modern businesses & learners.
           </p>
         </div>
       </div>

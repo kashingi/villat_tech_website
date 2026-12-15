@@ -48,9 +48,9 @@ export const WHY_CHOOSE_US = [
     icon: 'hub',
   },
   {
-    title: 'Rooted in Nyali, Built to Global Standards',
+    title: 'Rooted in Westlands, Nairobi, Built to Global Standards',
     description:
-      'Accessible on-site support across Nyali, Mombasa County, and the wider Coast region backed by international software engineering practices.',
+      'Accessible on-site support across Westlands, Nairobi, and nationwide Kenya delivery backed by international software engineering practices.',
     icon: 'location_on',
   },
   {
@@ -64,8 +64,8 @@ export const WHY_CHOOSE_US = [
     icon: 'workspace_premium',
   },
   {
-    title: 'Practical, Practitioner-Led Training',
-    description: 'Through Villa Tech Academy, learners develop practical software engineering skills through structured training, project-based learning and exposure to real-world development workflows.',
+    title: 'Practical, Practitioner-Led Online Training',
+    description: 'Through Villa Tech Academy, learners develop practical digital, AI and software engineering skills through 100% online live instructor-led cohorts, project-based learning and real-world workflows.',
     icon: 'workspace_premium',
   },
   {
@@ -78,10 +78,10 @@ export const WHY_CHOOSE_US = [
 export const TESTIMONIALS: Testimonial[] = [
   {
     id: 't1',
-    quote: 'Villa Tech Solutions transformed our hotel Wi-Fi infrastructure in Nyali and installed 24 IP surveillance cameras with minimal disruption to our guests. Connectivity complaints dropped to zero overnight',
+    quote: 'Villa Tech Solutions transformed our hotel Wi-Fi infrastructure in Westlands, Nairobi and installed 24 IP surveillance cameras with minimal disruption to our guests. Connectivity complaints dropped to zero overnight',
     author: 'Rashid Hassan',
     role: 'Operations Director',
-    organization: 'Coral Palm Boutique Hotel, Nyali',
+    organization: 'Coral Palm Boutique Hotel, Westlands, Nairobi',
     department: 'Networking & CCTV',
     initials: 'RM',
   },

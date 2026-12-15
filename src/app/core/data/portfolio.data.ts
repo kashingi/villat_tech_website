@@ -19,13 +19,13 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     year: '2024',
     summary: 'A secure and reliable platform designed to support churches in managing their operations, strengthening stewardship, and serving their communities with excellence.',
     description:
-      'Designed and developed a fast, SEO-engineered corporate property showcase tailored for Nyali and Diani coastal real estate buyers. Features instant filtering by location and unit type, high-resolution gallery views, and lead capture directly linked to the sales desk.',
+      'Designed and developed a fast, SEO-engineered corporate platform tailored for Kenyan financial and institutional clients. Features clean service navigation, high-resolution layouts, and lead capture directly linked to the advisory desk.',
     image: 'images/caritas-kanisa.png',
     technologies: ['Angular', 'TypeScript', 'Tailwind CSS', 'SEO', 'Google Maps'],
     highlights: [
-      'Sub-1.5s page load times on 4G coastal mobile networks',
-      '64% increase in qualified viewing inquiries within 90 days',
-      'Structured schema markup for top Mombasa real estate search rankings',
+      'Sub-1.5s page load times on Kenyan 4G mobile networks',
+      '64% increase in qualified service inquiries within 90 days',
+      'Structured schema markup for top Nairobi search rankings',
     ],
     liveUrl: 'https://caritas-kanisa.emtechhouse.co.ke',
     featured: true,
@@ -56,12 +56,12 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     title: 'Coastline Living E-Commerce Store',
     category: 'E-Commerce',
     client: 'Coastline Home & Decor',
-    location: 'Nyali & Nairobi',
+    location: 'Westlands, Nairobi',
     year: '2025',
     summary:
       'Modern online retail platform with smart category filtering, live inventory sync, delivery zone pricing, and M-Pesa checkout UX.',
     description:
-      'Built a sleek omnichannel e-commerce system uniting showroom stock in Nyali with nationwide online delivery. Customers enjoy effortless mobile browsing, curated collections, real-time stock checks, and automated order status updates.',
+      'Built a sleek omnichannel e-commerce system uniting showroom stock in Westlands, Nairobi with nationwide online delivery. Customers enjoy effortless mobile browsing, curated collections, real-time stock checks, and automated order status updates.',
     image: 'images/software-project.jpg',
     technologies: ['Angular', 'Tailwind CSS', 'Spring Boot', 'M-Pesa Ready', 'MySQL'],
     highlights: [
@@ -73,11 +73,11 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     featured: true,
   },
   {
-    id: 'nyali-hotel-wifi',
+    id: 'westlands-hotel-wifi',
     title: 'Enterprise Resort Wi-Fi & Fiber Backbone',
     category: 'Networking',
     client: 'Coral Palm Boutique Hotel',
-    location: 'Nyali Beach, Mombasa',
+    location: 'Westlands, Nairobi',
     year: '2026',
     summary:
       'Property-wide high-density Wi-Fi 6 deployment, segmented guest/staff VLANs, and dual-ISP failover covering 72 rooms and conference halls.',
@@ -93,44 +93,44 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     featured: true,
   },
   {
-    id: 'mombasa-warehouse-cctv',
+    id: 'nairobi-warehouse-cctv',
     title: '32-Channel IP CCTV & Perimeter Security',
     category: 'CCTV',
-    client: 'Kipevu Cold Storage & Logistics',
-    location: 'Changamwe, Mombasa',
+    client: 'Metro Cold Storage & Logistics',
+    location: 'Industrial Area, Nairobi',
     year: '2025',
     summary:
       'High-definition 4K perimeter and loading-bay IP surveillance system with color night vision, 60-day NVR retention, and mobile director viewing.',
     description:
-      'Designed and installed a weather-sealed IP camera architecture engineered to withstand coastal humidity and salt air. Provides crisp license plate visibility at entry gates, motion alerts, and encrypted smartphone monitoring for management.',
+      'Designed and installed a weather-sealed IP camera architecture engineered to withstand heavy dust, rain, and round-the-clock industrial activity. Provides crisp license plate visibility at entry gates, motion alerts, and encrypted smartphone monitoring for management.',
     image: 'images/networking-cctv.jpg',
     technologies: ['4K IP Cameras', 'PoE Switches', 'NVR Storage', 'Remote Mobile View', 'UPS Backup'],
     highlights: [
-      'Marine-grade weatherproof IP67 housings suited for coastal Mombasa',
+      'Heavy-duty weatherproof IP67 housings suited for industrial Nairobi facilities',
       '60-day continuous high-definition recording with surge & UPS protection',
       'Dedicated preventative quarterly maintenance SLA',
     ],
     featured: false,
   },
   {
-    id: 'nyali-medical-website',
-    title: 'Nyali Care Diagnostics Corporate Site',
+    id: 'westlands-medical-website',
+    title: 'Westlands Care Diagnostics Corporate Site',
     category: 'Websites',
-    client: 'Nyali Care Medical Centre',
-    location: 'Links Road, Nyali',
+    client: 'Westlands Care Medical Centre',
+    location: 'Westlands, Nairobi',
     year: '2025',
     summary:
       'Clean, accessible healthcare website featuring department directories, lab service guides, insurance panel lookup, and instant appointment requests.',
     description:
-      'Crafted a trustworthy, calming digital presence for a multi-specialty Nyali clinic. Patients quickly locate specialist hours, verify accepted insurance covers including SHA, and message reception via WhatsApp with one tap.',
+      'Crafted a trustworthy, calming digital presence for a multi-specialty Westlands clinic. Patients quickly locate specialist hours, verify accepted insurance covers including SHA, and message reception via WhatsApp with one tap.',
     image: 'images/coastal-web.jpg',
     technologies: ['Angular', 'Angular Material', 'Tailwind CSS', 'Local SEO'],
     highlights: [
       'WCAG-conscious typography and clear mobile navigation',
-      'Ranked #1 locally for key Nyali diagnostic clinic queries',
+      'Ranked #1 locally for key Westlands diagnostic clinic queries',
       'Reduced phone switchboard congestion through online booking forms',
     ],
-    liveUrl: 'https://villatechsolutions.co.ke/demos/nyali-care',
+    liveUrl: 'https://villatechsolutions.co.ke/demos/westlands-care',
     featured: false,
   },
   {
@@ -138,7 +138,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     title: 'Campus Structured LAN & Computer Lab Setup',
     category: 'Networking',
     client: 'Tudor Crest Academy',
-    location: 'Mombasa County',
+    location: 'Nairobi County',
     year: '2025',
     summary:
       'Complete 45-seat computer lab networking, managed gigabit switching, content filtering, and faculty Wi-Fi across three academic blocks.',
@@ -154,11 +154,11 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     featured: false,
   },
   {
-    id: 'nyali-apartments-cctv',
+    id: 'westlands-apartments-cctv',
     title: 'Smart Residential Estate CCTV & Intercom Link',
     category: 'CCTV',
     client: 'Palm View Apartments',
-    location: 'Nyali, Mombasa',
+    location: 'Westlands, Nairobi',
     year: '2026',
     summary:
       'Integrated 16-camera HD surveillance covering basement parking, elevators, rooftops, and gatehouse monitoring station.',

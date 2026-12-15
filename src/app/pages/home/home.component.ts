@@ -51,7 +51,7 @@ import {
               class="inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-400/10 px-4 py-1.5 text-xs font-semibold tracking-wide text-sky-300"
             >
               <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
-              <span>Nyali, Mombasa County &middot; Kenya</span>
+              <span>Westlands, Nairobi &middot; Kenya</span>
             </div>
 
             <h1
@@ -126,7 +126,7 @@ import {
             >
               <img
                 src="images/hero-tech-welcome.jpg"
-                alt="Welcome to Villa Tech Solutions — Kenyan engineering team collaborating in Nyali, Mombasa"
+                alt="Welcome to Villa Tech Solutions — Kenyan engineering team collaborating in Westlands, Nairobi"
                 class="aspect-[16/11] w-full object-cover"
               />
               <div
@@ -193,7 +193,7 @@ import {
             <app-section-header
               eyebrow="Who We Are"
               title="One Trusted Technology Partner. Complete Solutions. Endless Possibilities."
-              subtitle="Based in Nyali, Mombasa County, Villa Tech Solutions Limited brings together technology, innovation and expertise to help businesses operate smarter, organizations stay connected and individuals build successful careers in technology."
+              subtitle="Based in Westlands, Nairobi, Kenya, Villa Tech Solutions Limited brings together technology, innovation and expertise to help businesses operate smarter, organizations stay connected and individuals build successful careers in technology."
             />
 
             <p class="mt-5 text-base leading-relaxed text-slate-600">
@@ -238,10 +238,10 @@ import {
                 </div>
                 <div>
                   <h3 class="font-display text-sm font-bold text-slate-950">
-                    Local Nyali Presence
+                    Westlands, Nairobi Presence
                   </h3>
                   <p class="mt-1 text-xs leading-relaxed text-slate-600">
-                    Fast on-site dispatch across Nyali, Mombasa County, and
+                    Fast on-site dispatch across Westlands, Nairobi, and
                     remote Kenya-wide delivery.
                   </p>
                 </div>
@@ -743,7 +743,7 @@ export class HomeComponent {
       department: "Networking",
       title: "CCTV Installation & Maintenance",
       summary:
-        "HD & 4K IP surveillance with weatherproof coastal enclosures, NVR recording, and encrypted smartphone remote viewing.",
+        "HD & 4K IP surveillance with weatherproof outdoor enclosures, NVR recording, and encrypted smartphone remote viewing.",
       icon: "videocam",
     },
     {
@@ -789,7 +789,7 @@ export class HomeComponent {
       mode: "service",
       title: `Inquire: ${serviceName}`,
       subtitle:
-        "Tell us what you need and our Nyali team will respond promptly.",
+        "Tell us what you need and our Westlands team will respond promptly.",
       preselectedTopic: serviceName,
     };
     this.dialog.open(InquiryDialogComponent, {
@@ -804,7 +804,7 @@ export class HomeComponent {
     const data: InquiryDialogData = {
       mode: "course",
       title: `Academy Inquiry: ${programName}`,
-      subtitle: "In-person cohorts in Nyali, Mombasa & hybrid live labs.",
+      subtitle: "100% online live instructor-led cohorts & interactive labs.",
       preselectedTopic: programName,
     };
     this.dialog.open(InquiryDialogComponent, {

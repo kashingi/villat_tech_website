@@ -22,6 +22,6 @@ describe('App', () => {
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.textContent).toContain('Villa Tech');
-    expect(compiled.textContent).toContain('Nyali, Mombasa County');
+    expect(compiled.textContent).toContain('Westlands, Nairobi, Kenya');
   });
 });

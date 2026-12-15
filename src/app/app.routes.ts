@@ -9,7 +9,7 @@ export const routes: Routes = [
   },
   {
     path: 'about',
-    title: 'About Us | Villa Tech Solutions Limited — Nyali, Mombasa',
+    title: 'About Us | Villa Tech Solutions Limited — Westlands, Nairobi',
     loadComponent: () =>
       import('./pages/about/about.component').then((m) => m.AboutComponent),
   },
@@ -45,7 +45,7 @@ export const routes: Routes = [
   },
   {
     path: 'contact',
-    title: 'Contact Us | Villa Tech Solutions Limited — Nyali, Mombasa',
+    title: 'Contact Us | Villa Tech Solutions Limited — Westlands, Nairobi',
     loadComponent: () =>
       import('./pages/contact/contact.component').then((m) => m.ContactComponent),
   },

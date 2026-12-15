@@ -45,21 +45,21 @@ export const SITE_CONFIG: SiteConfig = {
   companyName: 'Villa Tech Solutions Limited',
   shortName: 'Villa Tech',
   tagline:
-    'Modern networking, reliable cyber & digital operations, custom software engineering, and industry-ready technology training in Nyali, Mombasa.',
+    'Modern networking, reliable cyber & digital operations, custom software engineering, and 100% online industry-ready technology training from Westlands, Nairobi, Kenya.',
   location: {
-    area: 'Nyali',
-    city: 'Mombasa County',
+    area: 'Westlands',
+    city: 'Nairobi',
     country: 'Kenya',
-    fullAddress: 'Links Road, Nyali, Mombasa County, Kenya',
-    landmark: 'Nyali Commercial District — along Links Road',
+    fullAddress: 'Westlands, Nairobi, Kenya',
+    landmark: 'Westlands Commercial District — Nairobi, Kenya',
     coordinates: {
-      lat: -4.0273,
-      lng: 39.7136,
+      lat: -1.2635,
+      lng: 36.8024,
     },
     mapEmbedUrl:
-      'https://www.google.com/maps?q=Nyali,+Mombasa,+Kenya&z=14&output=embed',
+      'https://www.google.com/maps?q=Westlands,+Nairobi,+Kenya&z=14&output=embed',
     mapDirectionsUrl:
-      'https://www.google.com/maps/search/?api=1&query=Nyali+Mombasa+Kenya',
+      'https://www.google.com/maps/search/?api=1&query=Westlands+Nairobi+Kenya',
   },
   contact: {
     phoneDisplay: '+254 712 345 678',

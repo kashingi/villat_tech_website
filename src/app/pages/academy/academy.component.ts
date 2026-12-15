@@ -50,7 +50,7 @@ type CourseLevelFilter = 'All' | 'Beginner' | 'Intermediate' | 'Career Track';
             </h1>
 
             <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
-              Gain practical technology skills through mentor-led training in Nyali, Mombasa, and flexible hybrid live labs. Explore IT &amp; Digital Literacy, AI Literacy, and Full-Stack Software Engineering, covering MS Office, Google Workspace, AI productivity, HTML5, CSS3, JavaScript, TypeScript, Angular, Java, Spring Boot, MySQL and CI/CD.
+              Gain practical technology skills through mentor-led virtual training across Kenya, and globally. Explore IT &amp; Digital Literacy, AI Literacy, and Full-Stack Software Engineering, covering MS Office, Google Workspace, AI productivity, HTML5, CSS3, JavaScript, TypeScript, Angular, Java, Spring Boot, MySQL and CI/CD.
             </p>
             <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
               Complement your technical skills with professional CV writing, LinkedIn optimization and personal branding services designed to help you stand out.
@@ -84,8 +84,8 @@ type CourseLevelFilter = 'All' | 'Beginner' | 'Intermediate' | 'Career Track';
                 <p class="text-xs text-slate-400">Real GitHub Projects</p>
               </div>
               <div>
-                <p class="font-display text-xl font-bold text-brand-gold">Nyali &amp; Hybrid</p>
-                <p class="text-xs text-slate-400">Flexible Study Modes</p>
+                <p class="font-display text-xl font-bold text-brand-gold">100% Online</p>
+                <p class="text-xs text-slate-400">Live Mentor-Led Cohorts</p>
               </div>
               <div>
                 <p class="font-display text-xl font-bold text-brand-gold">Career Ready</p>
@@ -98,7 +98,7 @@ type CourseLevelFilter = 'All' | 'Beginner' | 'Intermediate' | 'Career Track';
             <div class="overflow-hidden rounded-3xl border border-white/15 bg-navy-900 shadow-2xl">
               <img
                 src="images/academy-coding.jpg"
-                alt="Villa Tech Academy coding lab in Nyali, Mombasa"
+                alt="Villa Tech Academy live online training and coding session"
                 class="aspect-[16/11] w-full object-cover"
               />
               <div class="p-5">
@@ -263,7 +263,7 @@ type CourseLevelFilter = 'All' | 'Beginner' | 'Intermediate' | 'Career Track';
     <app-cta-banner
       eyebrow="Admissions Open"
       title="Not Sure Which Programme Is Right for You?"
-      description="Speak with a Villa Tech Academy advisor in Nyali or on WhatsApp. We will recommend the right roadmap based on your background and career timeline."
+      description="Speak with a Villa Tech Academy advisor online or on WhatsApp. We will recommend the right roadmap based on your background and career timeline."
       primaryLabel="Talk to an Advisor"
       primaryRoute="/contact"
       secondaryLabel="Chat with Academy Desk"
@@ -294,9 +294,9 @@ export class AcademyComponent {
         'No. Our Introduction to Web Development programme is designed for beginners with no previous coding experience. For intermediate and career-track programmes, we recommend having the relevant foundational knowledge.',
     },
     {
-      question: 'Where are in-person classes held, and is remote/hybrid learning available?',
+      question: 'How are classes delivered — do you offer physical classes?',
       answer:
-        'In-person labs take place at our Villa Tech Academy hub in Nyali, Mombasa. We also offer structured hybrid and live online evening/weekend cohorts for working professionals and university students across Africa.',
+        'All Villa Tech Academy programs are delivered 100% online via interactive, mentor-led live sessions, screen-shared labs, and guided project reviews. We offer flexible weekday, evening, and weekend online cohorts for students and working professionals across Kenya and Africa.',
     },
     {
       question: 'Will I graduate with real projects and a certificate?',

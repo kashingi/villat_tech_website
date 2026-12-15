@@ -29,7 +29,7 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
             Engineering Connectivity. Building Digital Products &amp; Empowering Tech Talent
           </h1>
           <p class="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">
-            Based in Nyali, Mombasa County, Kenya, Villa Tech Solutions Limited partners with
+            Based in Westlands, Nairobi, Kenya, Villa Tech Solutions Limited partners with
             corporate organizations, growing SMEs, institutions and ambitious learners to turn
             modern technology into everyday competitive advantage. <br />
             We bring together networking and infrastructure, digital operations, software
@@ -54,7 +54,7 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
               <p>
                 <strong class="font-semibold text-slate-900">{{ siteConfig.companyName }}</strong>
                 was established in
-                <strong class="font-semibold text-slate-900">Nyali, Mombasa County</strong>
+                <strong class="font-semibold text-slate-900">Westlands, Nairobi, Kenya</strong>
                 with a clear conviction: Businesses and individuals deserve access to reliable,
                 professional and practical technology solutions that address their real-world needs.
               </p>
@@ -152,7 +152,7 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
             </div>
             <h3 class="mt-6 font-display text-2xl font-extrabold text-white">Our Vision</h3>
             <p class="mt-4 text-base leading-relaxed text-slate-300">
-              To become a leading technology solutions and digital talent development company in the Kenyan Coast and across East Africa, recognized for engineering excellence, dependable client relationships, innovative solutions and the development of skilled technology professionals through Villa Tech Academy.
+              To become a leading technology solutions and digital talent development company in Kenya and across Africa, recognized for engineering excellence, dependable client relationships, innovative solutions and the development of skilled technology professionals through Villa Tech Academy.
             </p>
           </div>
         </div>
@@ -241,7 +241,7 @@ import { CtaBannerComponent } from '../../shared/components/cta-banner/cta-banne
     <app-cta-banner
       eyebrow="Partner With Us"
       title="Let's Discuss Your Next Technology Initiative"
-      description="Whether you are planning an office network upgrade in Nyali, improving your organization's security, developing a custom web application, seeking dependable digital services or looking to advance your software engineering skills, Villa Tech Solutions Limited is ready to help."
+      description="Whether you are planning an office network upgrade in Westlands, improving your organization's security, developing a custom web application, seeking dependable digital services or looking to advance your software engineering skills, Villa Tech Solutions Limited is ready to help."
     />
   `,
 })

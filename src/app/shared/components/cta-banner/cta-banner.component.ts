@@ -63,7 +63,7 @@ export class CtaBannerComponent {
   readonly eyebrow = input<string>('Ready to Collaborate');
   readonly title = input<string>('Let’s Build Reliable Technology Together');
   readonly description = input<string>(
-    'From enterprise Wi-Fi and CCTV in Nyali to custom web applications and Villa Tech Academy enrollments — speak directly with our team.'
+    'From enterprise Wi-Fi and CCTV in Westlands to custom web applications and Villa Tech Academy online enrollments — speak directly with our team.'
   );
   readonly primaryLabel = input<string>('Contact Our Team');
   readonly primaryRoute = input<string>('/contact');

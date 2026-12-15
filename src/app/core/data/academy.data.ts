@@ -6,7 +6,7 @@ export const COURSE_PROGRAMS: CourseProgram[] = [
     title: 'IT & Digital Literacy',
     level: 'Beginner',
     duration: '6 Weeks',
-    format: 'In-Person (Nyali) & Hybrid Live Labs',
+    format: '100% Online — Live Instructor-Led Cohorts',
     summary:
       'Build everyday workplace fluency across core IT skills, Microsoft Office (Word, Excel, PowerPoint), Google Workspace cloud tools, and safe digital habits.',
     description:
@@ -45,7 +45,7 @@ export const COURSE_PROGRAMS: CourseProgram[] = [
     title: 'AI Literacy',
     level: 'Beginner',
     duration: '4 Weeks',
-    format: 'In-Person (Nyali) & Hybrid Live Labs',
+    format: '100% Online — Live Instructor-Led Cohorts',
     summary:
       'Demystify artificial intelligence and master practical prompting, smart research, Office & Workspace AI workflows, and responsible AI use — zero coding required.',
     description:
@@ -83,7 +83,7 @@ export const COURSE_PROGRAMS: CourseProgram[] = [
     title: 'Introduction to Web Development',
     level: 'Beginner',
     duration: '6 Weeks',
-    format: 'In-Person (Nyali) & Hybrid Live Labs',
+    format: '100% Online — Live Instructor-Led Cohorts',
     summary: 'Start with the foundations of modern web development. Learn to create responsive websites, add interactive features with JavaScript and collaborate using Git and GitHub.',
     description: 'Designed for aspiring developers, students and career changers with no prior coding experience. By the end of the programme, you will have built and published responsive, multi-page websites from scratch.',
     technologies: [
@@ -117,7 +117,7 @@ export const COURSE_PROGRAMS: CourseProgram[] = [
     title: 'Frontend Web Development',
     level: 'Intermediate',
     duration: '10 Weeks',
-    format: 'In-Person (Nyali) & Hybrid Live Labs',
+    format: '100% Online — Live Instructor-Led Cohorts',
     summary:
       'Develop the skills to build maintainable, professional frontend applications using TypeScript, Angular and modern styling frameworks.',
     description:
@@ -160,7 +160,7 @@ export const COURSE_PROGRAMS: CourseProgram[] = [
     title: 'Backend Web Development',
     level: 'Intermediate',
     duration: '12 Weeks',
-    format: 'In-Person (Nyali) & Hybrid Live Labs',
+    format: '100% Online — Live Instructor-Led Cohorts',
     summary:
       'Learn to develop reliable backend applications and REST APIs using Java, Spring Boot and MySQL.',
     description:
@@ -204,7 +204,7 @@ export const COURSE_PROGRAMS: CourseProgram[] = [
     title: 'Full-Stack Web Development',
     level: 'Career Track',
     duration: '20 Weeks',
-    format: 'Intensive Cohort — In-Person (Nyali) & Hybrid',
+    format: 'Intensive Cohort — 100% Online Live Sessions',
     summary:
       'Our flagship programme brings frontend and backend engineering together, equipping you to develop complete, database-driven web applications.',
     description:

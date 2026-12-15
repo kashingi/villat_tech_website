@@ -71,7 +71,7 @@ export const DEPARTMENTS: Department[] = [
     image: 'images/operations-services.jpg',
     accentClass: 'from-navy-950 to-navy-900',
     badgeClass: 'bg-navy-950/5 text-navy-950 border-navy-950/15',
-    ctaLabel: 'Visit Our Nyali Desk',
+    ctaLabel: 'Visit Our Westlands Desk',
     ctaRoute: '/contact',
     services: [
       {

@@ -10,7 +10,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
-    slug: 'building-resilient-office-wifi-and-cctv-in-coastal-mombasa',
+    slug: 'building-resilient-office-wifi-and-cctv-for-kenyan-businesses',
     title: 'Designing Reliable Office Wi-Fi & CCTV Networks for Kenyan Businesses',
     category: 'Technology',
     excerpt:
@@ -29,7 +29,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: 'The Hidden Cost of Unplanned Network Architecture',
         paragraphs: [
           'For growing businesses across Kenya, reliable connectivity is essential to daily operations. Point-of-sale systems, cloud-based ERP platforms, VoIP communication and CCTV surveillance all depend on a stable network.. Yet many offices still rely on a single ISP-supplied router tucked behind a reception desk.',
-          'Concrete walls, multi-floor layouts, and coastal humidity rapidly expose the limits of consumer hardware, causing dropped video calls, sluggish cloud sync, and frustrating guest Wi-Fi experiences.',
+          'Concrete walls, multi-floor layouts, and high device density rapidly expose the limits of consumer hardware, causing dropped video calls, sluggish cloud sync, and frustrating guest Wi-Fi experiences.',
         ],
       },
       {
@@ -131,7 +131,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
   {
-    slug: 'local-seo-playbook-for-mombasa-and-kenyan-businesses',
+    slug: 'local-seo-playbook-for-nairobi-and-kenyan-businesses',
     title: 'The 2026 Local SEO Playbook for Growing Businesses in Kenya & Across Africa',
     category: 'SEO & Insights',
     excerpt:
@@ -149,7 +149,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: 'Local Search Connects Businesses with Ready-to-Buy Customers',
         paragraphs: [
-          'When someone searches for "Wi-Fi installation in Nyali" or "web development in Mombasa", they are often looking for a service provider they can contact.',
+          'When someone searches for "Wi-Fi installation in Westlands" or "web development in Nairobi", they are often looking for a service provider they can contact.',
           'Appearing in relevant Google Search results and Google Maps helps your business reach these potential customers when they are actively looking for your services.'
         ],
       },

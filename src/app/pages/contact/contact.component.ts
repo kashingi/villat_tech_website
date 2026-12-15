@@ -29,7 +29,7 @@ import { SITE_CONFIG, buildWhatsAppUrl } from '../../core/config/site.config';
             Let’s Talk About Your Project, Site Survey, or Academy Enrollment
           </h1>
           <p class="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">
-            Reach our team in <strong class="text-white">Nyali, Mombasa County, Kenya</strong> via
+            Reach our team in <strong class="text-white">Westlands, Nairobi, Kenya</strong> via
             the inquiry form below, direct phone, email, or instant WhatsApp messaging.
           </p>
         </div>
@@ -193,7 +193,7 @@ import { SITE_CONFIG, buildWhatsAppUrl } from '../../core/config/site.config';
                       id="contact-subject"
                       type="text"
                       formControlName="subject"
-                      placeholder="e.g. Office Wi-Fi & CCTV Quote in Nyali"
+                      placeholder="e.g. Office Wi-Fi & CCTV Quote in Westlands, Nairobi"
                       class="w-full rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-3 text-sm text-slate-900 outline-none transition-all focus:border-sky-500 focus:bg-white focus:ring-2 focus:ring-sky-500/20"
                     />
                     @if (isInvalid('subject')) {
@@ -414,7 +414,7 @@ import { SITE_CONFIG, buildWhatsAppUrl } from '../../core/config/site.config';
           <div class="relative h-[380px] w-full bg-slate-100">
             <iframe
               [src]="safeMapUrl"
-              title="Villa Tech Solutions Limited Location — Nyali, Mombasa County, Kenya"
+              title="Villa Tech Solutions Limited Location — Westlands, Nairobi, Kenya"
               class="h-full w-full border-0"
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"

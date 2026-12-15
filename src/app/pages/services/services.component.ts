@@ -34,7 +34,7 @@ import {
             Comprehensive Technology Services Built for Businesses &amp; Individuals
           </h1>
           <p class="mt-5 text-base leading-relaxed text-slate-300 sm:text-lg">
-            From enterprise Wi-Fi and CCTV deployments in Nyali to KRA/eCitizen digital operations,
+            From enterprise Wi-Fi and CCTV deployments in Westlands to KRA/eCitizen digital operations,
             custom Angular &amp; Spring Boot software engineering, and Villa Tech Academy training.
           </p>
         </div>
@@ -239,7 +239,7 @@ import {
     <app-cta-banner
       eyebrow="Need a Custom Scope?"
       title="Tell Us About Your Business or Personal Tech Requirement"
-      description="Combine networking, CCTV, daily operations, or custom software engineering into a clean, cost-effective package tailored by our Nyali team."
+      description="Combine networking, CCTV, daily operations, or custom software engineering into a clean, cost-effective package tailored by our Westlands team."
       primaryLabel="Request Custom Proposal"
       primaryRoute="/contact"
     />
@@ -272,7 +272,7 @@ export class ServicesComponent {
     const data: InquiryDialogData = {
       mode: 'service',
       title: `Service Inquiry: ${topic}`,
-      subtitle: 'Receive a prompt response or schedule a site consultation in Mombasa.',
+      subtitle: 'Receive a prompt response or schedule a site consultation in Westlands.',
       preselectedTopic: topic,
     };
     this.dialog.open(InquiryDialogComponent, {
